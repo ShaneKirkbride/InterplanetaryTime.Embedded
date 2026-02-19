@@ -1,0 +1,9 @@
+network:
+  proxy: http://proxy:8080
+board_manager:
+  additional_urls:
+    - https://espressif.github.io/arduino-esp32/package_esp32_index.json
+directories:
+  data: /workspace/InterplanetaryTime.Embedded/.arduino/data
+  downloads: /workspace/InterplanetaryTime.Embedded/.arduino/downloads
+  user: /workspace/InterplanetaryTime.Embedded/.arduino/user
